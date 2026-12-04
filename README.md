@@ -21,6 +21,9 @@ computer in years.
 
 ### what i'm up to
 
+- 🎁 **[Year in Code](https://yearincode.app)**, your GitHub year as a story you tap through, card
+  by card, with music. Enter a username and it is ready in seconds; every frame is drawn in WebGL
+  and the video is made in your browser.
 - 🚓 **[Exit Only](https://arcnode.dev/projects/exit-only)**, a police chase through a rainy night
   city that changes every run, with a sliding-car puzzle on the side. Godot, Blender, and a lot of
   late-night playtesting.
