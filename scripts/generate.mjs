@@ -224,10 +224,10 @@ const PROJECTS = [
     tags: ['Tauri', 'Rust', 'security'],
   },
   {
-    id: 'arcflux',
-    title: 'ArcFlux',
-    line: 'Color tracking and physics for projection mapping.',
-    tags: ['TypeScript', 'canvas', 'webcam'],
+    id: 'year-in-code',
+    title: 'Year in Code',
+    line: 'Your GitHub year as a story you tap through.',
+    tags: ['Next.js', 'WebGL', 'TypeScript'],
   },
   {
     id: 'rosa',
